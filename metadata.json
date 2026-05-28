@@ -1,0 +1,6 @@
+{
+  "name": "Villa Baleen & Luxury Loft",
+  "description": "A luxury holiday awaits you in Byron Bay. Architecturally designed, Balinese-inspired three-bedroom house and private luxury loft by artist Jo-Anne. Complete with heated private pool, outdoor stone baths, and original artworks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
